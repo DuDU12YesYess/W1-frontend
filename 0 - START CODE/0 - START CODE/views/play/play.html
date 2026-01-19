@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="quiz.js"></script>
+  </head>
+  <body>
+    <div id="start" style="display: none">Start Quiz!</div>
+
+    <div id="quiz">
+      <div id="question">QQQQQQQQ</div>
+
+      <div id="choices">
+        <div class="choice" id="A" onclick="onPlayerSubmit('A')">AAAA</div>
+        <div class="choice" id="B" onclick="onPlayerSubmit('B')">BBBB</div>
+        <div class="choice" id="C" onclick="onPlayerSubmit('C')">CCCC</div>
+        <div class="choice" id="D" onclick="onPlayerSubmit('D')">DD</div>
+      </div>
+      <div id="emojis">
+        <div id="emojis0"><img src="image/0.png" alt="sad++"></div>
+        <div id="emojis1"><img src="image/1.png" alt="sad"></div>
+        <div id="emojis2"><img src="image/2.png" alt="mid"></div>
+        <div id="emojis3"><img src="image/3.png" alt="happy"></div>
+        <div id="emojis4"><img src="image/4.png" alt="happy++"></div>
+      </div>
+      <div id="scoreContainer" style="display: none"></div>
+      <div id="final"></div>
+    </div>
+    
+  </body>
+</html>

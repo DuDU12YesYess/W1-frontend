@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Editor</title>
+    <link rel="stylesheet" href="../../css/edit.css" />
+</head>
+<body>
+    <div class="header">
+        <h1>📝 Quiz Editor</h1>
+        <button id="backBtn">← Back to Menu</button>
+    </div>
+    
+    <div class="question-list">
+        <h2>Questions List</h2>
+        <div id="questionsContainer"></div>
+        <button id="addQuestionBtn" class="add-btn">+ Add New Question</button>
+    </div>
+    
+    <div id="questionthing" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="Mtitle" id="title">Create New Question</h2>
+            </div>
+            
+            <form id="questionForm">
+                <div class="form-group">
+                    <label for="questionTitle">Question Title</label>
+                    <input type="text" id="questionTitle" placeholder="Enter the question..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Answers</label>
+                    <div id="answersContainer">
+                        <div class="answer-input">
+                            <span class="answer-letter">A</span>
+                            <input type="text" class="answer-text" data-letter="A" placeholder="Answer A" required>
+                            <div class="correct-checkbox">
+                                <input type="radio" name="correctAnswer" value="A" id="correctA">
+                                <label for="correctA">Correct</label>
+                            </div>
+                        </div>
+                        <div class="answer-input">
+                            <span class="answer-letter">B</span>
+                            <input type="text" class="answer-text" data-letter="B" placeholder="Answer B" required>
+                            <div class="correct-checkbox">
+                                <input type="radio" name="correctAnswer" value="B" id="correctB">
+                                <label for="correctB">Correct</label>
+                            </div>
+                        </div>
+                        <div class="answer-input">
+                            <span class="answer-letter">C</span>
+                            <input type="text" class="answer-text" data-letter="C" placeholder="Answer C" required>
+                            <div class="correct-checkbox">
+                                <input type="radio" name="correctAnswer" value="C" id="correctC">
+                                <label for="correctC">Correct</label>
+                            </div>
+                        </div>
+                        <div class="answer-input">
+                            <span class="answer-letter">D</span>
+                            <input type="text" class="answer-text" data-letter="D" placeholder="Answer D" required>
+                            <div class="correct-checkbox">
+                                <input type="radio" name="correctAnswer" value="D" id="correctD">
+                                <label for="correctD">Correct</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button type="button" id="cancelBtn" class="cancel-btn">Cancel</button>
+                    <button type="submit" id="saveBtn" class="save-btn">Create</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="edit.js"></script>
+</body>
+</html>
